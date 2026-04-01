@@ -1,9 +1,11 @@
+import resumePdf from "../../data/cv.pdf";
+
 const links = ["GITHUB", "LINKEDIN", "EMAIL", "RESUME"];
 const urls = {
-  GITHUB: "https://github.com",
-  LINKEDIN: "https://linkedin.com",
-  EMAIL: "mailto:ujwal.shirpurkar@gmail.com",
-  RESUME: "/resume.pdf",
+  GITHUB: "https://github.com/Prof-Larry",
+  LINKEDIN: "https://www.linkedin.com/in/ujwal-shirpurkar-04840617b",
+  EMAIL: "mailto:ujjwalshirpurkar1@gmail.com",
+  RESUME: resumePdf,
 };
 
 export default function Footer() {
@@ -36,6 +38,8 @@ export default function Footer() {
                 <a
                   key={l}
                   href={urls[l as keyof typeof urls]}
+                  target="_blank"
+                  rel="noreferrer"
                   style={{
                     fontFamily: "DM Mono, monospace",
                     fontSize: 11,

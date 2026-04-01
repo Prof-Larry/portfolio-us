@@ -51,7 +51,7 @@ export default function Hero() {
                 textTransform: "uppercase",
               }}
             >
-              Full-Stack JavaScript Engineer
+              Full-Stack Software Engineer
             </span>
           </div>
         </div>
@@ -61,7 +61,7 @@ export default function Hero() {
           className="animate-fade-up"
           style={{
             fontFamily: "Syne, sans-serif",
-            fontSize: "clamp(52px, 8vw, 96px)",
+            fontSize: "clamp(44px, 7vw, 84px)",
             lineHeight: 0.95,
             letterSpacing: "-3px",
             fontWeight: 800,
@@ -142,50 +142,54 @@ export default function Hero() {
           className="flex flex-wrap animate-fade-up"
           style={{ gap: 24, animationDelay: "0.8s" }}
         >
-          <button
-            style={{
-              padding: "16px 40px",
-              background: "#10B981",
-              color: "#080B09",
-              fontFamily: "DM Mono, monospace",
-              fontSize: 12,
-              textTransform: "uppercase",
-              letterSpacing: "0.1em",
-              border: "none",
-              cursor: "pointer",
-              transition: "filter 0.3s",
-            }}
-            onMouseEnter={(e) =>
-              (e.currentTarget.style.filter = "brightness(1.1)")
-            }
-            onMouseLeave={(e) =>
-              (e.currentTarget.style.filter = "brightness(1)")
-            }
-          >
-            View Projects
-          </button>
-          <button
-            style={{
-              padding: "16px 40px",
-              background: "transparent",
-              color: "#F4F7F5",
-              fontFamily: "DM Mono, monospace",
-              fontSize: 12,
-              textTransform: "uppercase",
-              letterSpacing: "0.1em",
-              border: "1px solid rgba(255,255,255,0.06)",
-              cursor: "pointer",
-              transition: "background 0.3s",
-            }}
-            onMouseEnter={(e) =>
-              (e.currentTarget.style.background = "rgba(255,255,255,0.03)")
-            }
-            onMouseLeave={(e) =>
-              (e.currentTarget.style.background = "transparent")
-            }
-          >
-            Get in Touch
-          </button>
+          <a href={`#${"PROJECTS".toLowerCase()}`}>
+            <button
+              style={{
+                padding: "16px 40px",
+                background: "#10B981",
+                color: "#080B09",
+                fontFamily: "DM Mono, monospace",
+                fontSize: 12,
+                textTransform: "uppercase",
+                letterSpacing: "0.1em",
+                border: "none",
+                cursor: "pointer",
+                transition: "filter 0.3s",
+              }}
+              onMouseEnter={(e) =>
+                (e.currentTarget.style.filter = "brightness(1.1)")
+              }
+              onMouseLeave={(e) =>
+                (e.currentTarget.style.filter = "brightness(1)")
+              }
+            >
+              View Projects
+            </button>
+          </a>
+          <a href={`#${"CONTACT".toLowerCase()}`}>
+            <button
+              style={{
+                padding: "16px 40px",
+                background: "transparent",
+                color: "#F4F7F5",
+                fontFamily: "DM Mono, monospace",
+                fontSize: 12,
+                textTransform: "uppercase",
+                letterSpacing: "0.1em",
+                border: "1px solid rgba(255,255,255,0.06)",
+                cursor: "pointer",
+                transition: "background 0.3s",
+              }}
+              onMouseEnter={(e) =>
+                (e.currentTarget.style.background = "rgba(255,255,255,0.03)")
+              }
+              onMouseLeave={(e) =>
+                (e.currentTarget.style.background = "transparent")
+              }
+            >
+              Get in Touch
+            </button>
+          </a>
         </div>
       </div>
     </header>
