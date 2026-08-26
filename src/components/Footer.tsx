@@ -2,8 +2,8 @@ import resumePdf from "../../data/cv.pdf";
 
 const links = ["GITHUB", "LINKEDIN", "EMAIL", "RESUME"];
 const urls = {
-  GITHUB: "https://github.com/Prof-Larry",
-  LINKEDIN: "https://www.linkedin.com/in/ujwal-shirpurkar-04840617b",
+  GITHUB: "https://github.com/Ujwal-Shirpurkar",
+  LINKEDIN: "https://www.linkedin.com/in/ujwal-shirpurkar",
   EMAIL: "mailto:ujjwalshirpurkar1@gmail.com",
   RESUME: resumePdf,
 };
@@ -93,8 +93,8 @@ export default function Footer() {
                   lineHeight: 1.6,
                 }}
               >
-                Precision-engineered systems for the modern web environment.
-                Built with JavaScript and relentless curiosity.
+                Software engineer working across full-stack web and Power BI.
+                Open to working-student roles in data, BI, and full-stack.
               </p>
             </div>
           </div>
@@ -117,7 +117,7 @@ export default function Footer() {
               color: "#9AADA3",
             }}
           >
-            UJWAL SHIRPURKAR © 2024
+            UJWAL SHIRPURKAR © 2026
           </span>
           <span
             style={{

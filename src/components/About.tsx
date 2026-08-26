@@ -1,8 +1,8 @@
 const stats = [
-  { value: '2+ Years', label: 'Production Experience' },
-  { value: '5+',       label: 'Apps Shipped' },
-  { value: '30%',      label: 'Downtime Reduction' },
-  { value: null,       label: 'English / German', dual: ['C1 ENG', 'B1 DEU'] },
+  { value: '3+ Years', label: 'Professional Experience' },
+  { value: '7+',       label: 'Backend Microservices' },
+  { value: '12+',      label: 'Prod Defects Resolved' },
+  { value: null,       label: 'English / German', dual: ['C1 ENG', 'A2.2 DEU'] },
 ];
 
 export default function About() {
@@ -26,13 +26,13 @@ export default function About() {
               lineHeight: 1.2,
             }}
           >
-            Architecting Scalable<br />Digital Infrastructure
+            From Full-Stack<br />To Data &amp; BI
           </h2>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 24 }}>
             {[
-              'With a foundation built on rigorous engineering principles, I specialize in developing high-performance web applications using the JavaScript ecosystem. My approach is centered on architectural clarity and technical precision, ensuring every line of code serves a measurable purpose in the production environment.',
-              "Currently pursuing my Master's at FAU Erlangen-Nürnberg, I bridge the gap between academic theory and industry implementation. I focus on optimizing distributed systems and creating seamless user experiences that don't compromise on underlying performance metrics.",
-              '"Good enough" is the enemy of excellence. Whether it\'s refactoring a legacy codebase or designing a greenfield cloud architecture, I aim for structural integrity and future-proof scalability.',
+              "I'm a software engineer with 3+ years of professional experience across full-stack development and business intelligence. I've built and maintained backend microservices in Node.js and PostgreSQL, and shipped React interfaces for an enterprise ERP learning platform.",
+              'On the data side, I model Power BI dashboards — dimensional models, DAX measures, and role-specific views used by managers, admins, and end users. I\'m now doing an M.Sc. in International Information Systems (Wirtschaftsinformatik) at FAU Erlangen-Nürnberg.',
+              'I\'m moving deliberately toward the data and business side of tech. What I care about is correctness: clean models, measures that reconcile to the source, and interfaces that hold up in production.',
             ].map((p, i) => (
               <p key={i} style={{ color: '#9AADA3', fontSize: 14, lineHeight: 1.8, margin: 0, fontFamily: 'DM Mono, monospace' }}>
                 {p}

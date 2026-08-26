@@ -133,6 +133,55 @@ body {
   opacity: 1;
 }
 
+/* Power BI responsive 16:9 embed */
+.pbi-embed {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #080B09;
+  border: 1px solid rgba(16,185,129,0.15);
+  overflow: hidden;
+}
+.pbi-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.pbi-poster {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  cursor: pointer;
+  border: 0;
+  color: #e1e3df;
+  font-family: "DM Mono", monospace;
+  background:
+    radial-gradient(circle at 50% 42%, rgba(16,185,129,0.12), transparent 60%),
+    #0D1410;
+  transition: background 0.3s;
+}
+.pbi-poster:hover { background:
+    radial-gradient(circle at 50% 42%, rgba(16,185,129,0.18), transparent 60%),
+    #0D1410; }
+.pbi-play {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #10B981;
+  display: grid;
+  place-items: center;
+  transition: transform 0.25s ease, filter 0.25s ease;
+}
+.pbi-poster:hover .pbi-play { transform: scale(1.06); filter: brightness(1.1); }
+.pbi-play svg { fill: #080B09; margin-left: 3px; }
+
 /* SVG Schematic animations */
 @keyframes rotateCW  { from { transform: rotate(0deg);   } to { transform: rotate(360deg);  } }
 @keyframes rotateCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg);    } }

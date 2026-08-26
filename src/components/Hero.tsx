@@ -1,6 +1,6 @@
 import SchematicSVG from "./SchematicSVG";
 
-const pills = ["Nürnberg, Germany", "MSc @ FAU", "Available April 2026"];
+const pills = ["Nürnberg, Germany", "M.Sc @ FAU", "Working student · 15–20h/wk"];
 
 export default function Hero() {
   return (
@@ -51,7 +51,7 @@ export default function Hero() {
                 textTransform: "uppercase",
               }}
             >
-              Full-Stack Software Engineer
+              Software Engineer · Data &amp; BI
             </span>
           </div>
         </div>
@@ -88,7 +88,8 @@ export default function Hero() {
               lineHeight: 1.6,
             }}
           >
-            I build systems that are precise, purposeful, and production-ready
+            I build full-stack web apps and Power BI data models — an engineer
+            moving toward analytics, reporting, and BI.
             {/* <span
               className="cursor-blink"
               style={{
